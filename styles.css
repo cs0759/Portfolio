@@ -871,3 +871,44 @@ h2 span, .hero h1 em { color: #555f55; }
   .contact-picture { float: none; margin-left: 0; }
   .actions .btn { font-size: 17px; padding: 16px 20px; }
 }
+
+/* Compact homepage — issue #2 */
+header { height: 66px; }
+.hero { padding-block: 24px; grid-template-columns: minmax(0, 1fr) 160px; gap: 24px; }
+.hero h1 { font-size: clamp(36px, 4vw, 60px); }
+.hero .micro:first-child { margin-bottom: 12px; }
+.hero-copy > p { margin: 12px 0; font-size: 17px; max-width: 760px; }
+.hero .portrait { margin-top: 0; }
+.initials { font-size: 65px; }
+.about-copy { max-width: 850px; }
+.about-copy p { margin: 8px 0; font-size: 15px; line-height: 1.5; }
+.actions .btn { min-height: 44px; padding: 10px 18px; }
+.section { padding-block: 28px; }
+.kicker { margin-bottom: 16px; }
+.education .split { grid-template-columns: 1fr 2fr; gap: 20px; align-items: center; }
+.education .split > div:first-child { display: flex; align-items: center; gap: 12px; }
+.education .section-picture { width: 72px; margin: 0; }
+.education h2, .work h2 { font-size: 30px; }
+.education h3 { font-size: 18px; margin: 0; }
+.education p { font-size: 15px; margin: 2px 0; }
+.workhead { margin-bottom: 16px; }
+.workhead p { margin: 6px 0; }
+.projects { gap: 18px; }
+.project .visual { display: block; height: clamp(180px, 20vw, 290px); }
+.project-info { padding: 16px; min-height: 0; }
+.project-info h3 { font-size: 21px; margin: 8px 0; }
+.project-info > p { font-size: 15px; margin-bottom: 12px; }
+.project-footer { padding-top: 10px; }
+.more { margin-top: 18px; padding-top: 12px; }
+.skills-picture, .contact-picture { max-width: 160px; }
+.skill-list > div { padding: 12px 0; }
+.contact-inner { padding: 0; }
+.contact h2 { font-size: clamp(36px, 5vw, 70px); margin: 12px 0; }
+footer { min-height: 0; padding-block: 20px; }
+@media(max-width:760px) {
+  .hero { grid-template-columns: 1fr; }
+  .hero .portrait { max-width: 120px; }
+  .education .split { grid-template-columns: 1fr; }
+  .section { padding-block: 24px; }
+  header nav { top: 66px; }
+}
