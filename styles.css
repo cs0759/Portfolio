@@ -1216,3 +1216,20 @@ main#main .project:hover .project-photo{transform:rotate(-.6deg)}
 @media(max-width:600px){main#main{width:94%;margin-top:8px}main#main .section{padding:12px}main#main .hero{padding:12px 8px}main#main .hero-name p{font-size:18px}main#main .projects{gap:9px}main#main .project-info h3{font-size:15px}.project-footer{flex-wrap:wrap}.scrap{width:40%}}
 @media(max-width:360px){main#main .projects{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){main#main .project:hover .project-photo{transform:none}}
+
+/* Desktop collage rails: independent of the document flow */
+.scrapbook-background{display:block;position:absolute;top:48px;bottom:0;left:0;right:0;width:100%;height:auto;overflow:hidden;pointer-events:none;z-index:0}
+.scrapbook-background .scrap{position:absolute;display:block;width:clamp(130px,23vw,390px);max-width:none;margin:0}
+.scrapbook-background .scrap img{display:block;width:100%;height:auto;max-width:none}
+.scrap-1,.scrap-3,.scrap-5{left:-2%;right:auto}
+.scrap-2,.scrap-4,.scrap-6{right:-2%;left:auto}
+.scrap-1,.scrap-2{top:0}
+.scrap-3,.scrap-4{top:340px}
+.scrap-5,.scrap-6{top:740px}
+@media(min-width:901px){
+main#main{display:block;width:66%;max-width:1000px;margin:12px auto 24px;position:relative;z-index:1}
+main#main .projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;max-width:none;gap:12px}
+main#main .project{display:flex;flex-direction:column;width:100%}
+main#main .project-photo img{width:100%;height:auto;object-fit:contain}
+}
+@media(max-width:600px){.scrapbook-background .scrap{width:35vw;opacity:.7}}
