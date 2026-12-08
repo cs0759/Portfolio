@@ -853,3 +853,21 @@ h2 span, .hero h1 em { color: #555f55; }
   .initials { font-size: 75px; }
   .section { padding-block: 44px; }
 }
+
+/* Combined profile and larger primary links */
+.hero { align-items: start; }
+.hero .portrait { margin-top: 40px; }
+.about-copy { max-width: 680px; font-size: 17px; line-height: 1.75; color: #42463f; }
+.about-copy p { margin: 16px 0; }
+.actions .btn { font-size: 18px; padding: 18px 26px; min-height: 58px; gap: 24px; border: 2px solid #222824; }
+.actions .btn-outline { background: transparent; color: #222824; }
+.actions .btn-outline:hover { background: #e0e2da; }
+.section-picture { display: block; width: 100%; max-width: 330px; height: auto; margin: 24px 0; }
+.skills-picture { margin-top: 0; }
+.contact-picture { float: right; max-width: 260px; margin-left: 24px; }
+.contact-inner { display: flow-root; }
+@media (max-width: 760px) {
+  .hero .portrait { margin-top: 0; }
+  .contact-picture { float: none; margin-left: 0; }
+  .actions .btn { font-size: 17px; padding: 16px 20px; }
+}
