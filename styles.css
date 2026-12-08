@@ -1123,3 +1123,11 @@ header{height:54px}
 @media(max-width:1000px){.projects{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){header nav{top:54px}.hero{padding:14px 20px;grid-template-columns:minmax(0,1fr) 88px;gap:10px}.hero .portrait{max-width:88px}.hero h1{font-size:clamp(28px,6vw,42px)}.project-info h3{font-size:17px}.education .section-picture{width:110px;max-width:110px}}
 @media(max-width:480px){.projects{grid-template-columns:1fr}.hero h1{font-size:30px}.hero-topline{flex-wrap:wrap;gap:3px}.hero .micro{font-size:9px}.hero .actions{gap:5px}.hero .actions .btn{padding:7px 9px;gap:5px}}
+
+/* Issue #7 — personal masthead */
+.hero-name{grid-column:1/-1;text-align:center;position:relative}
+.hero .hero-name h1{font-size:clamp(40px,5.4vw,76px);font-weight:800;line-height:1;margin:0;letter-spacing:-.065em}
+.hero-name p{font-size:14px;margin:4px 0 0;color:var(--muted)}
+.hero{row-gap:10px}
+.hero-copy>.hero-slogan{font-family:'Bricolage Grotesque',sans-serif;font-size:clamp(19px,2.4vw,34px);font-weight:700;letter-spacing:-.045em;line-height:1.1;margin:5px 0 7px;color:var(--accent)}
+@media(max-width:760px){.hero .hero-name h1{font-size:clamp(38px,9vw,60px)}.hero-name p{font-size:13px}}
