@@ -1069,3 +1069,22 @@ footer .footlogo{font-family:'Syne',sans-serif;font-weight:800}
  .more{flex-wrap:wrap}
 }
 @media(prefers-reduced-motion:reduce){.project-photo img{transition:none}}
+
+/* Project-first masthead */
+.hero{padding-block:14px 12px;grid-template-columns:minmax(0,1fr) 76px;gap:18px;align-items:center}
+.hero h1{font-size:clamp(32px,3.6vw,53px);max-width:none;line-height:1.05;margin:5px 0 7px}
+.hero-copy>.micro{margin:5px 0;font-size:10px}
+.hero-copy>p{margin:0 0 8px;max-width:850px}
+.hero .actions{margin:0;gap:8px}
+.hero .actions .btn{min-height:32px;padding:5px 10px}
+.hero .portrait{max-width:76px;margin-top:0!important}
+.hero .initials{font-size:42px}
+.hero .portrait-placeholder>small{display:none}
+.work.section{padding-block:14px 22px}
+.work .kicker{margin-bottom:6px}
+.workhead{margin-bottom:10px}
+.workhead h2{font-size:clamp(27px,3vw,40px)}
+.workhead p{margin-top:3px}
+.education .about-copy{display:block;margin-top:12px;padding-top:8px}
+.education .about-copy p{margin:6px 0}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-block:14px}.hero .portrait{display:none}.hero h1{font-size:clamp(32px,6.5vw,46px)}.work.section{padding-block:14px 20px}}
