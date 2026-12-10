@@ -1274,3 +1274,8 @@ main#main .project-photo img { width: 100%; height: 100%; object-fit: cover; }
 main#main .project-info { display: flex; flex-direction: column; flex: 1; justify-content: flex-start; }
 main#main .project-footer { margin-top: auto; }
 @media (max-width: 480px) { main#main .projects { grid-template-columns: 1fr; grid-auto-rows: auto; } }
+
+/* Lowercase navigation and unboxed name masthead */
+header nav a, header .nav-contact, header .brand small { text-transform: lowercase; }
+main#main .hero-name, main#main .hero-name h1, main#main .hero-name p { background: transparent; background-image: none; box-shadow: none; border: 0; }
+main#main .hero-name::before, main#main .hero-name::after, main#main .hero-name h1::before, main#main .hero-name h1::after { display: none; }
