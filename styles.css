@@ -1233,3 +1233,35 @@ main#main .project{display:flex;flex-direction:column;width:100%}
 main#main .project-photo img{width:100%;height:auto;object-fit:contain}
 }
 @media(max-width:600px){.scrapbook-background .scrap{width:35vw;opacity:.7}}
+
+
+/* Cool-toned, crisp Helvetica editorial edition */
+:root {
+  --paper: #e9eff3;
+  --white: #f6f9fb;
+  --ink: #20323f;
+  --muted: #4b626f;
+  --line: #aebfc9;
+  --accent: #28566c;
+  --pop: #b9d2dc;
+}
+body, body * { font-family: Helvetica, Arial, sans-serif !important; }
+body { background: #c4d3dd; }
+header, footer { background: var(--paper); color: var(--ink); }
+header { border-bottom: 1px solid var(--line); }
+.brand strong { transform: none; letter-spacing: -.06em; }
+main#main { box-shadow: none; border: 1px solid var(--line); }
+main#main::before, main#main::after, .scrap::after { display: none; }
+.scrapbook-background .scrap { transform: none; padding: 0; background: var(--white); box-shadow: none; border: 1px solid var(--line); }
+main#main .hero-name p { font-style: normal; font-weight: 400; }
+.hero h1 em, .workhead h2 em, .contact h2 em, .contact h2 { font-style: normal; color: var(--accent); }
+.hero-copy > p, .about-copy p, .project-info > p, .workhead p, .education p, .skills .split > div > p, .skill-list p, .contact-inner > p, .micro, .meta, .kicker, .facts small, .skill-list small, .project-footer small { color: var(--muted); }
+.hero-copy > p b, .about b, .kicker span:first-child { color: var(--ink); }
+main#main .project .project-photo { background: var(--white); padding: 0; border: 1px solid var(--line); box-shadow: none; }
+main#main .project:hover .project-photo { transform: none; }
+.education .section-picture, .skills .retro-photo, .contact-inner .contact-nature { transform: none; padding: 0; background: var(--white); border: 1px solid var(--line); box-shadow: none; }
+.actions .btn, .btn { background: var(--accent); color: white; border-color: var(--accent); }
+.actions .btn-outline { background: transparent; color: var(--ink); }
+.actions .btn:hover, .btn:hover { background: var(--pop); color: var(--ink); }
+.nav-contact { background: var(--pop); color: var(--ink); border-color: var(--accent); }
+footer > span, footer > small { color: var(--muted); }
