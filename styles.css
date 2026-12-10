@@ -1326,3 +1326,9 @@ main#main .contact h2 { color: #000; font-size: clamp(25px, 3.2vw, 42px); line-h
   .scrapbook-background.mac-wallpapers { justify-items: center; }
   .scrapbook-background.mac-wallpapers .scrap { width: 78%; max-width: 220px; height: auto; aspect-ratio: 16 / 10; }
 }
+
+/* DOSBox-inspired blue side gutters; keep the central portfolio white */
+@media (min-width: 901px) {
+  body { background-color: #0000aa; }
+  main#main, header { background-color: #fff; }
+}
