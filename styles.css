@@ -1317,6 +1317,12 @@ main#main #skills .skill-list small { font-size: 13px; }
 }
 
 /* Classic Macintosh interface details */
-body { background: #fff url("images/classic-mac-control-panels.webp") repeat; background-size: 646px 389px; }
+body { background: #fff; }
 main#main .contact h2 { color: #000; font-size: clamp(25px, 3.2vw, 42px); line-height: 1.12; }
 .classic-mac-menu { position: relative; z-index: 2; width: 100%; aspect-ratio: 1024 / 20; min-height: 18px; background: #ddd url("images/classic-mac-desktop.webp") no-repeat center top; background-size: 100% auto; border-bottom: 1px solid #777; }
+
+/* Center smaller wallpapers in the white side gutters */
+@media (min-width: 901px) {
+  .scrapbook-background.mac-wallpapers { justify-items: center; }
+  .scrapbook-background.mac-wallpapers .scrap { width: 78%; max-width: 220px; height: auto; aspect-ratio: 16 / 10; }
+}
