@@ -1357,3 +1357,9 @@ main#main .actions a[href="#work"] { background: linear-gradient(100deg,#ff5d65,
   body > header .brand { grid-column: 1; justify-self: start; }
   body > header nav#nav { grid-column: 2; justify-self: center; margin: 0; display: flex; justify-content: center; }
 }
+
+/* Casting collage: crop away the incomplete bottom row */
+main#main .project-photo img.model-collage { object-position: center top; }
+main#main .project-photo:has(.model-collage) { position: relative; }
+main#main .project-photo img.model-collage { position: absolute; width: 100%; height: auto; min-height: 100%; top: 0; left: 0; }
+main#main #education h2, main#main #skills h2, main#main #skills h2 span { color: #000; }
