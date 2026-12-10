@@ -1265,3 +1265,12 @@ main#main .project:hover .project-photo { transform: none; }
 .actions .btn:hover, .btn:hover { background: var(--pop); color: var(--ink); }
 .nav-contact { background: var(--pop); color: var(--ink); border-color: var(--accent); }
 footer > span, footer > small { color: var(--muted); }
+
+/* Uniform four-project grid */
+main#main .projects { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 1fr; gap: 16px; align-items: stretch; }
+main#main .project { height: 100%; }
+main#main .project .project-photo { aspect-ratio: 3 / 2; height: auto; overflow: hidden; flex: none; }
+main#main .project-photo img { width: 100%; height: 100%; object-fit: cover; }
+main#main .project-info { display: flex; flex-direction: column; flex: 1; justify-content: flex-start; }
+main#main .project-footer { margin-top: auto; }
+@media (max-width: 480px) { main#main .projects { grid-template-columns: 1fr; grid-auto-rows: auto; } }
