@@ -1340,3 +1340,13 @@ main#main .contact h2 { color: #000; font-size: clamp(25px, 3.2vw, 42px); line-h
   .dos-background span { position: absolute; left: var(--x); top: var(--y); color: var(--tone); font: 12px/1.4 "Courier New", monospace !important; white-space: nowrap; opacity: .75; }
   .scrapbook-background.mac-wallpapers .scrap { border: 4px solid #fff; border-radius: 0; box-sizing: border-box; }
 }
+
+/* Classic Mac OS menu bar */
+body > header { background: linear-gradient(#fafafa,#d2d2d2); border-bottom: 1px solid #555; padding: 5px 16px; min-height: 34px; gap: 18px; }
+body > header .brand { display: flex; align-items: center; gap: 8px; }
+body > header .brand strong { font-size: 17px; letter-spacing: 0; color: #000; line-height: 1; }
+body > header .classic-apple { display: inline-block; width: 18px; height: 20px; background: url("images/classic-mac-desktop.webp") no-repeat -14px 0; background-size: 1024px 768px; flex-shrink: 0; }
+body > header nav a, body > header .brand strong { font-family: Geneva, Chicago, Helvetica, Arial, sans-serif !important; font-weight: 700; text-transform: none; color: #000; }
+body > header nav a { font-size: 14px; letter-spacing: 0; }
+body > header .nav-contact { display: none; }
+main#main .actions a[href="#work"] { background: linear-gradient(100deg,#ff5d65,#ffb44d,#ffe36b,#80dc89,#65c9ff,#b19aff); color: #111; border: 1px solid #333; }
