@@ -1283,3 +1283,6 @@ main#main .hero-name::before, main#main .hero-name::after, main#main .hero-name 
 /* White header and central content panel */
 header, main#main { background: #fff; }
 main#main .hero, main#main .section { background: transparent; }
+
+/* Black name masthead */
+main#main .hero-name h1 { color: #000; }
