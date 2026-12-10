@@ -1279,3 +1279,7 @@ main#main .project-footer { margin-top: auto; }
 header nav a, header .nav-contact, header .brand small { text-transform: lowercase; }
 main#main .hero-name, main#main .hero-name h1, main#main .hero-name p { background: transparent; background-image: none; box-shadow: none; border: 0; }
 main#main .hero-name::before, main#main .hero-name::after, main#main .hero-name h1::before, main#main .hero-name h1::after { display: none; }
+
+/* White header and central content panel */
+header, main#main { background: #fff; }
+main#main .hero, main#main .section { background: transparent; }
